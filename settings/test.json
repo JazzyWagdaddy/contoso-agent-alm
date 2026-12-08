@@ -1,0 +1,9 @@
+{
+  "EnvironmentVariables": [
+    {
+      "SchemaName": "contoso_HRPolicyUrl",
+      "Value": "https://contoso.example/hr/policies?env=test"
+    }
+  ],
+  "ConnectionReferences": []
+}
