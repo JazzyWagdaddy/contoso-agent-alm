@@ -1,0 +1,14 @@
+<environmentvariabledefinition schemaname="contoso_HRPolicyUrl">
+  <defaultvalue>https://contoso.example/hr/policies?env=dev</defaultvalue>
+  <description default="Where the HR Helper points employees for full policy text. Differs per environment.">
+    <label description="Where the HR Helper points employees for full policy text. Differs per environment." languagecode="1033" />
+  </description>
+  <displayname default="HR Policy URL">
+    <label description="HR Policy URL" languagecode="1033" />
+  </displayname>
+  <introducedversion>1.0.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>

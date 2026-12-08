@@ -1,0 +1,11 @@
+<botcomponent schemaname="contoso_ContosoHRHelper.gpt.default">
+  <componenttype>15</componenttype>
+  <description>Answers Contoso employee questions about PTO, benefits, holidays, and onboarding. Demo agent for the Agent Lifecycle to GitHub training.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>Contoso HR Helper</name>
+  <parentbotid>
+    <schemaname>contoso_ContosoHRHelper</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>
